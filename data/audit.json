@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-11-01 07:18:06",
-  "generated_at_iso": "2026-11-01T07:18:06+0000",
+  "generated_at": "2026-12-01 17:13:25",
+  "generated_at_iso": "2026-12-01T17:13:25+0000",
   "generator": "auto_check.py · L3 官方源巡检",
   "mode": "live",
   "baseline_updated": "2026-10-19",
-  "baseline_age_days": 13,
+  "baseline_age_days": 43,
   "max_age_days": 45,
   "baseline_expired": false,
   "summary": {
-    "ok": 10,
+    "ok": 4,
     "archived": 1,
-    "changed": 7,
-    "unreachable": 1,
+    "changed": 12,
+    "unreachable": 2,
     "no_source": 0,
     "seeded": 0,
     "total": 19
@@ -30,11 +30,11 @@
         {
           "url": "https://www.usgbc.org/leed/v41",
           "http": 200,
-          "bytes": 111352,
+          "bytes": 111705,
           "error": null,
-          "fetched_at": "2026-11-01T07:14:43+0000",
+          "fetched_at": "2026-12-01T17:09:57+0000",
           "from_cache": false,
-          "hash": "f820669e7dae03c3",
+          "hash": "0617c77cb94baca0",
           "baseline_hash": "20baca994c887c3f",
           "changed": true,
           "ssl_unverified": false
@@ -42,11 +42,11 @@
         {
           "url": "https://www.usgbc.org/leed/v5",
           "http": 200,
-          "bytes": 167431,
+          "bytes": 141880,
           "error": null,
-          "fetched_at": "2026-11-01T07:14:43+0000",
+          "fetched_at": "2026-12-01T17:09:58+0000",
           "from_cache": false,
-          "hash": "a0edd18de854e477",
+          "hash": "6fb3fc882a776e89",
           "baseline_hash": "03b560a435538a80",
           "changed": true,
           "ssl_unverified": false
@@ -78,11 +78,11 @@
         {
           "url": "https://www.breeam.com/",
           "http": 200,
-          "bytes": 358666,
+          "bytes": 357433,
           "error": null,
-          "fetched_at": "2026-11-01T07:14:45+0000",
+          "fetched_at": "2026-12-01T17:09:59+0000",
           "from_cache": false,
-          "hash": "a20cbe7d7b95f283",
+          "hash": "a3e0a0896704b800",
           "baseline_hash": "d3ab5747d743e082",
           "changed": true,
           "ssl_unverified": false
@@ -102,11 +102,11 @@
         {
           "url": "https://www.dgnb-system.de/en/",
           "http": 200,
-          "bytes": 121853,
+          "bytes": 125449,
           "error": null,
-          "fetched_at": "2026-11-01T07:14:46+0000",
+          "fetched_at": "2026-12-01T17:10:01+0000",
           "from_cache": false,
-          "hash": "0a636fc672bd14b2",
+          "hash": "347c15b9334dd74c",
           "baseline_hash": "a937e020e02c691d",
           "changed": true,
           "ssl_unverified": false
@@ -126,9 +126,9 @@
         {
           "url": "https://www1.bca.gov.sg/docs/default-source/docs-corp-buildsg/sustainability/20240101_certification_standard_r2.pdf",
           "http": 200,
-          "bytes": 490650,
+          "bytes": 490282,
           "error": "pdf-parse-error:PdfStreamError",
-          "fetched_at": "2026-11-01T07:14:48+0000",
+          "fetched_at": "2026-12-01T17:10:04+0000",
           "from_cache": false,
           "hash": null,
           "baseline_hash": null,
@@ -138,11 +138,11 @@
         {
           "url": "https://www1.bca.gov.sg/buildsg/sustainability",
           "http": 200,
-          "bytes": 490650,
+          "bytes": 490282,
           "error": null,
-          "fetched_at": "2026-11-01T07:14:49+0000",
+          "fetched_at": "2026-12-01T17:10:05+0000",
           "from_cache": false,
-          "hash": "2cfa2c4ae9f2711d",
+          "hash": "a2cb37f502b9a780",
           "baseline_hash": "483b50ffdd03c1ce",
           "changed": true,
           "ssl_unverified": false
@@ -152,7 +152,7 @@
     {
       "id": "beam",
       "abbr": "BEAM",
-      "status": "ok",
+      "status": "changed",
       "partial": false,
       "checked_at": "2026-10-19",
       "method": "官方原文比对（人工核读）",
@@ -164,11 +164,11 @@
           "http": 200,
           "bytes": 8985669,
           "error": null,
-          "fetched_at": "2026-11-01T07:14:57+0000",
+          "fetched_at": "2026-12-01T17:10:11+0000",
           "from_cache": false,
-          "hash": "d601be33817d6227",
+          "hash": "013f531c72eacba1",
           "baseline_hash": "d601be33817d6227",
-          "changed": false,
+          "changed": true,
           "ssl_unverified": false
         }
       ]
@@ -186,11 +186,11 @@
         {
           "url": "https://edgebuildings.com/certify/",
           "http": 200,
-          "bytes": 123882,
+          "bytes": 124392,
           "error": null,
-          "fetched_at": "2026-11-01T07:14:57+0000",
+          "fetched_at": "2026-12-01T17:10:12+0000",
           "from_cache": false,
-          "hash": "7a37c6ba8a12067c",
+          "hash": "37e9cbcb4cc315f0",
           "baseline_hash": "05beb674a6b7fe87",
           "changed": true,
           "ssl_unverified": false
@@ -210,9 +210,9 @@
         {
           "url": "https://www.gbca.au/green-star-buildings-v1-1",
           "http": 200,
-          "bytes": 219126,
+          "bytes": 219245,
           "error": null,
-          "fetched_at": "2026-11-01T07:14:58+0000",
+          "fetched_at": "2026-12-01T17:10:13+0000",
           "from_cache": false,
           "hash": "d52c06799567a72f",
           "baseline_hash": "d52c06799567a72f",
@@ -234,9 +234,9 @@
         {
           "url": "https://living-future.org/lbc/",
           "http": 200,
-          "bytes": 184010,
+          "bytes": 182207,
           "error": null,
-          "fetched_at": "2026-11-01T07:14:59+0000",
+          "fetched_at": "2026-12-01T17:10:13+0000",
           "from_cache": false,
           "hash": "7c8ebe06483c1f1f",
           "baseline_hash": "aaf874eab98e714d",
@@ -248,7 +248,7 @@
     {
       "id": "greenglobes",
       "abbr": "GG",
-      "status": "ok",
+      "status": "changed",
       "partial": true,
       "checked_at": "2026-10-19",
       "method": "官方原文比对（人工核读）",
@@ -270,13 +270,13 @@
         {
           "url": "https://thegbi.org/",
           "http": 200,
-          "bytes": 291764,
+          "bytes": 293412,
           "error": null,
-          "fetched_at": "2026-11-01T07:14:59+0000",
+          "fetched_at": "2026-12-01T17:10:14+0000",
           "from_cache": false,
-          "hash": "439d1ef6f70bd869",
+          "hash": "1c0f35a8ac118b21",
           "baseline_hash": "439d1ef6f70bd869",
-          "changed": false,
+          "changed": true,
           "ssl_unverified": false
         }
       ]
@@ -284,7 +284,7 @@
     {
       "id": "hqe",
       "abbr": "HQE",
-      "status": "ok",
+      "status": "changed",
       "partial": false,
       "checked_at": "2026-10-19",
       "method": "官方原文比对（人工核读）",
@@ -294,13 +294,13 @@
         {
           "url": "https://www.qualitel.org/",
           "http": 200,
-          "bytes": 101288,
+          "bytes": 101089,
           "error": null,
-          "fetched_at": "2026-11-01T07:15:00+0000",
+          "fetched_at": "2026-12-01T17:10:14+0000",
           "from_cache": false,
-          "hash": "1c86a42c0c78bb0a",
+          "hash": "68f372c2bbc3c705",
           "baseline_hash": "1c86a42c0c78bb0a",
-          "changed": false,
+          "changed": true,
           "ssl_unverified": false
         }
       ]
@@ -360,9 +360,9 @@
         {
           "url": "https://www.fitwel.org/",
           "http": 200,
-          "bytes": 848936,
+          "bytes": 771593,
           "error": null,
-          "fetched_at": "2026-11-01T07:15:35+0000",
+          "fetched_at": "2026-12-01T17:10:50+0000",
           "from_cache": false,
           "hash": "80ae0764b77585a9",
           "baseline_hash": "964cf4058ade714e",
@@ -390,7 +390,7 @@
           "http": 200,
           "bytes": 4933,
           "error": "page-too-short(maybe-js)",
-          "fetched_at": "2026-11-01T07:15:36+0000",
+          "fetched_at": "2026-12-01T17:10:50+0000",
           "from_cache": false,
           "hash": "d6ae75c3644a2017",
           "baseline_hash": "d6ae75c3644a2017",
@@ -402,7 +402,7 @@
           "http": 200,
           "bytes": 2240,
           "error": null,
-          "fetched_at": "2026-11-01T07:15:37+0000",
+          "fetched_at": "2026-12-01T17:10:50+0000",
           "from_cache": false,
           "hash": "32006b9ac509116b",
           "baseline_hash": "32006b9ac509116b",
@@ -438,7 +438,7 @@
           "http": 200,
           "bytes": 3749,
           "error": "page-too-short(maybe-js)",
-          "fetched_at": "2026-11-01T07:15:37+0000",
+          "fetched_at": "2026-12-01T17:10:51+0000",
           "from_cache": false,
           "hash": "f80a97bf30eb2920",
           "baseline_hash": "f80a97bf30eb2920",
@@ -450,7 +450,7 @@
     {
       "id": "cnhealth",
       "abbr": "健康标识",
-      "status": "ok",
+      "status": "changed",
       "partial": false,
       "checked_at": "2026-10-19",
       "method": "官方原文比对（人工核读）",
@@ -460,13 +460,13 @@
         {
           "url": "http://www.chinaasc.org.cn/",
           "http": 200,
-          "bytes": 81376,
+          "bytes": 81297,
           "error": null,
-          "fetched_at": "2026-11-01T07:15:39+0000",
+          "fetched_at": "2026-12-01T17:10:53+0000",
           "from_cache": false,
-          "hash": "fdbafba07effeb5d",
+          "hash": "097b874f8380c69f",
           "baseline_hash": "fdbafba07effeb5d",
-          "changed": false,
+          "changed": true,
           "ssl_unverified": false
         }
       ]
@@ -484,9 +484,9 @@
         {
           "url": "https://passiv.de/en/02_informations/02_passive-house-requirements/02_passive-house-requirements.htm",
           "http": 200,
-          "bytes": 54162,
+          "bytes": 54156,
           "error": null,
-          "fetched_at": "2026-11-01T07:15:41+0000",
+          "fetched_at": "2026-12-01T17:10:55+0000",
           "from_cache": false,
           "hash": "001e6a129874ab54",
           "baseline_hash": "001e6a129874ab54",
@@ -526,7 +526,7 @@
     {
       "id": "energystar",
       "abbr": "ES",
-      "status": "ok",
+      "status": "changed",
       "partial": false,
       "checked_at": "2026-10-19",
       "method": "官方原文比对（人工核读）",
@@ -536,13 +536,13 @@
         {
           "url": "https://www.energystar.gov/buildings/building-recognition/building-certification",
           "http": 200,
-          "bytes": 44665,
+          "bytes": 44696,
           "error": null,
-          "fetched_at": "2026-11-01T07:18:05+0000",
+          "fetched_at": "2026-12-01T17:13:17+0000",
           "from_cache": false,
-          "hash": "ca3db59e07d80bc5",
+          "hash": "c356687c5a7cddb2",
           "baseline_hash": "ca3db59e07d80bc5",
-          "changed": false,
+          "changed": true,
           "ssl_unverified": false
         }
       ]
@@ -550,8 +550,8 @@
     {
       "id": "sites",
       "abbr": "SITES",
-      "status": "ok",
-      "partial": false,
+      "status": "unreachable",
+      "partial": true,
       "checked_at": "2026-10-19",
       "method": "官方原文比对（人工核读）",
       "manual": null,
@@ -559,12 +559,12 @@
       "sources": [
         {
           "url": "https://sustainablesites.org/certification-guide",
-          "http": 200,
-          "bytes": 46574,
-          "error": null,
-          "fetched_at": "2026-11-01T07:18:06+0000",
+          "http": null,
+          "bytes": 0,
+          "error": "http-301",
+          "fetched_at": null,
           "from_cache": false,
-          "hash": "8e7e8ae969503d50",
+          "hash": null,
           "baseline_hash": "8e7e8ae969503d50",
           "changed": false,
           "ssl_unverified": false
